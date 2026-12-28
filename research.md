@@ -11,6 +11,8 @@ comments:
 
 
 <p>Preprints</p>
+1. Quadric fibration and A^1-connected components, (2026). <a href="https://hexagonmath.org/2612.06438v1" target="_blank">hexagonmath</a> <br>
+<i>A significant part of this article is AI-generated.</i>
 1. The Morel-Voevodsky Construction over Algebraic Stacks (with Felix Sefzig), (2025). <a href="https://arxiv.org/abs/2506.12820" target="_blank">arXiv</a>
 1. A Motivic Riemann-Roch Theorem for Deligne-Mumford Stacks (with Utsav Choudhury, Amit Hogadi), (2024). <a href="https://arxiv.org/abs/2412.05071" target="_blank">arXiv</a>
 1. A^1-connected stacky curves and the Brauer group of moduli of elliptic curves (with Suraj Yadav), (2024). <a href="https://arxiv.org/abs/2410.01525" target="_blank">arXiv</a>
